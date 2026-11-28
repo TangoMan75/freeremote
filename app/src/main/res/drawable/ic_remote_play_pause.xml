@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Derived from remotefreebox-gui/images/playpause.svg
+     https://github.com/MaximeCheramy/remotefreebox-gui
+     BSD-2-Clause, Copyright (c) 2016 Maxime Cheramy.
+     Recoloured white for the FreeRemote dark theme. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="18.33dp"
+    android:viewportWidth="21.3841"
+    android:viewportHeight="16.3257">
+    <group
+        android:translateX="-153.5941"
+        android:translateY="-268.9176">
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:fillType="evenOdd"
+            android:pathData="m 153.59413,269.08082 0,16.16244 10.6066,-8.33376 z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M164.8321,268.8914 H167.61 V285.2433 H164.8321 Z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M170.2617,268.9861 H173.0396 V285.338 H170.2617 Z" />
+    </group>
+</vector>

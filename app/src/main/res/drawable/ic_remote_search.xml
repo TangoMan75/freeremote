@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Derived from remotefreebox-gui/images/search.svg
+     https://github.com/MaximeCheramy/remotefreebox-gui
+     BSD-2-Clause, Copyright (c) 2016 Maxime Cheramy.
+     Recoloured white for the FreeRemote dark theme. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="22.75dp"
+    android:height="24dp"
+    android:viewportWidth="371.8339"
+    android:viewportHeight="392.2331">
+    <group
+        android:translateX="-174.2857"
+        android:translateY="-243.7908">
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="40"
+            android:pathData="M414.28571,373.79077 A110,110 0 1,1 194.28571,373.79077 A110,110 0 1,1 414.28571,373.79077 Z" />
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="40"
+            android:pathData="M 402.73164,479.69187 531.2459,622.6533" />
+    </group>
+</vector>

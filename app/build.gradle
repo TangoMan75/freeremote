@@ -1,0 +1,226 @@
+plugins {
+    id 'com.android.application'
+}
+
+def keystoreProperties = new Properties()
+def keystorePropertiesFile = rootProject.file("keystore.properties")
+if (keystorePropertiesFile.exists()) {
+    keystorePropertiesFile.withInputStream { keystoreProperties.load(it) }
+}
+
+def xliffDir = file('src/main/xliff')
+def generatedXliffResDir = file("$buildDir/generated/res/xliff")
+
+// Version comes from an exact git tag (v1.2.3 -> versionName 1.2.3,
+// versionCode 10203). Untagged local builds keep a stable development
+// version, while a CI tag that does not parse fails the build.
+def versionFromTag = { String tag ->
+    if (tag == null || tag.trim().isEmpty()) {
+        return null
+    }
+    def matcher = tag.trim() =~ /^v?(\d+)(?:\.(\d+))?(?:\.(\d+))?$/
+    if (!matcher.matches()) {
+        return null
+    }
+    int major = matcher.group(1).toInteger()
+    int minor = matcher.group(2) == null ? 0 : matcher.group(2).toInteger()
+    int patch = matcher.group(3) == null ? 0 : matcher.group(3).toInteger()
+    if (minor > 99 || patch > 99) {
+        return null
+    }
+    return [
+            name: "${major}.${minor}.${patch}",
+            code: major * 10000 + minor * 100 + patch
+    ]
+}
+
+def ciTag = System.getenv('GITHUB_REF_TYPE') == 'tag'
+        ? System.getenv('GITHUB_REF_NAME') : null
+def exactTag = ciTag
+if (exactTag == null) {
+    try {
+        def tagText = providers.exec {
+            workingDir rootProject.projectDir
+            commandLine 'git', 'describe', '--tags', '--exact-match', 'HEAD'
+            ignoreExitValue = true
+        }.standardOutput.asText.getOrNull()
+        if (tagText != null && !tagText.trim().isEmpty()) {
+            exactTag = tagText.trim()
+        }
+    } catch (Exception ignored) {
+        // No git checkout or no exact tag: keep the development fallback.
+    }
+}
+def appVersion = versionFromTag(exactTag)
+if (ciTag != null && appVersion == null) {
+    throw new GradleException("Release tag '${ciTag}' is not vMAJOR.MINOR.PATCH"
+            + " (optional leading v, minor and patch must be 0-99)")
+}
+if (appVersion == null) {
+    appVersion = [name: '1.0.0', code: 10000]
+}
+
+def escapeAndroidString = { String text ->
+    StringBuilder builder = new StringBuilder()
+    for (int i = 0; i < text.length(); i++) {
+        char c = text.charAt(i)
+        if (c == ((char) '\\') && i + 1 < text.length()
+                && (text.charAt(i + 1) == ((char) 'n')
+                || text.charAt(i + 1) == ((char) 't'))) {
+            builder.append('\\').append(text.charAt(i + 1))
+            i++
+        } else if (c == ((char) '\\')) {
+            builder.append('\\\\')
+        } else if (c == ((char) '\'')) {
+            builder.append("\\'")
+        } else if (c == ((char) '"')) {
+            builder.append('\\"')
+        } else if (c == ((char) '\n')) {
+            builder.append('\\n')
+        } else if (c == ((char) '&')) {
+            builder.append('&amp;')
+        } else if (c == ((char) '<')) {
+            builder.append('&lt;')
+        } else {
+            builder.append(c)
+        }
+    }
+    builder.toString()
+}
+
+def escapeXmlAttribute = { String text ->
+    text.replace('&', '&amp;')
+            .replace('"', '&quot;')
+            .replace('<', '&lt;')
+            .replace('>', '&gt;')
+}
+
+// Keys marked translatable="false" in the default strings must not be written
+// into values-* resources, or aapt rejects the duplicated translations.
+def nonTranslatableNames = { ->
+    Set<String> names = new HashSet<>()
+    File source = file('src/main/res/values/strings.xml')
+    if (!source.exists()) {
+        return names
+    }
+    def strings = new groovy.xml.XmlSlurper(false, false).parse(source)
+    strings.string.each { entry ->
+        if (entry.@translatable.text() == 'false') {
+            names.add(entry.@name.text())
+        }
+    }
+    return names
+}
+
+def generateXliffResources = tasks.register('generateXliffResources') {
+    inputs.dir(xliffDir)
+    inputs.file('src/main/res/values/strings.xml')
+    outputs.dir(generatedXliffResDir)
+    doLast {
+        delete generatedXliffResDir
+        if (!xliffDir.exists()) {
+            return
+        }
+        Set<String> skip = nonTranslatableNames()
+        xliffDir.listFiles({ File file -> file.name.endsWith('.xliff') } as FileFilter)
+                .each { File xliffFile ->
+            def xliff = new groovy.xml.XmlSlurper(false, false).parse(xliffFile)
+            String targetLanguage = xliff.file.@'target-language'.text()
+            if (!targetLanguage) {
+                return
+            }
+            def valuesDir = new File(generatedXliffResDir, "values-${targetLanguage}")
+            valuesDir.mkdirs()
+            def writer = new File(valuesDir, 'strings.xml').newPrintWriter('UTF-8')
+            try {
+                writer.println('<?xml version="1.0" encoding="utf-8"?>')
+                writer.println('<resources>')
+                xliff.file.body.'trans-unit'.each { unit ->
+                    String name = unit.@id.text()
+                    if (skip.contains(name)) {
+                        return
+                    }
+                    String target = unit.target.text()
+                    writer.println("    <string name=\"${escapeXmlAttribute(name)}\">"
+                            + "${escapeAndroidString(target)}</string>")
+                }
+                writer.println('</resources>')
+            } finally {
+                writer.close()
+            }
+        }
+    }
+}
+
+android {
+    namespace 'fr.tangoman.freeremote'
+    compileSdk 36
+
+    sourceSets {
+        main {
+            res.srcDirs += generatedXliffResDir.path
+        }
+    }
+
+    defaultConfig {
+        applicationId "fr.tangoman.freeremote"
+        minSdk 24
+        targetSdk 36
+        versionCode appVersion.code
+        versionName appVersion.name
+    }
+
+    signingConfigs {
+        release {
+            if (keystorePropertiesFile.exists() && keystoreProperties['storeFile']) {
+                storeFile rootProject.file(keystoreProperties['storeFile'])
+                storePassword keystoreProperties['storePassword']
+                keyAlias keystoreProperties['keyAlias']
+                keyPassword keystoreProperties['keyPassword']
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            shrinkResources false
+            if (keystorePropertiesFile.exists() && keystoreProperties['storeFile']) {
+                signingConfig signingConfigs.release
+            }
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    buildFeatures {
+        buildConfig false
+    }
+
+    applicationVariants.all { variant ->
+        variant.outputs.all { output ->
+            output.outputFileName = "com.tangoman75.freeremote.apk"
+        }
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.7.1'
+    implementation 'androidx.swiperefreshlayout:swiperefreshlayout:1.1.0'
+    implementation 'com.google.android.material:material:1.12.0'
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.json:json:20240303'
+}
+
+preBuild.dependsOn generateXliffResources
+
+// The release workflow compares the pushed tag with this value.
+tasks.register('printVersion') {
+    doLast {
+        println "${android.defaultConfig.versionName} ${android.defaultConfig.versionCode}"
+    }
+}
