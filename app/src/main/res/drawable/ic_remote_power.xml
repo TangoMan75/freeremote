@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Derived from remotefreebox-gui/images/power.svg
+     https://github.com/MaximeCheramy/remotefreebox-gui
+     BSD-2-Clause, Copyright (c) 2016 Maxime Cheramy.
+     Recoloured white for the FreeRemote dark theme. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="23dp"
+    android:height="24dp"
+    android:viewportWidth="188.03"
+    android:viewportHeight="196.2">
+    <group
+        android:translateX="-283.0331"
+        android:translateY="-451.4796">
+        <group
+            android:translateX="24.2561"
+            android:translateY="911.3333"
+            android:rotation="-64.65"
+            android:scaleX="1.0894"
+            android:scaleY="1.1173">
+            <path
+                android:fillColor="#00000000"
+                android:strokeColor="#FFFFFFFF"
+                android:strokeWidth="22.66"
+                android:strokeLineJoin="miter"
+                android:strokeLineCap="butt"
+                android:pathData="m 505.57895,148.28871 a 70.219299,68.463814 0 0 1 -54.81435,66.79595 70.219299,68.463814 0 0 1 -78.86507,-37.4881 70.219299,68.463814 0 0 1 20.21097,-83.244485 70.219299,68.463814 0 0 1 87.73298,0.963182" />
+        </group>
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="25"
+            android:strokeLineJoin="miter"
+            android:strokeLineCap="square"
+            android:pathData="m 377.04814,464.94097 0,75.78535" />
+    </group>
+</vector>

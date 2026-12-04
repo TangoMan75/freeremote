@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Derived from remotefreebox-gui/images/mute.svg
+     https://github.com/MaximeCheramy/remotefreebox-gui
+     BSD-2-Clause, Copyright (c) 2016 Maxime Cheramy.
+     Recoloured white for the FreeRemote dark theme. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="19.28dp"
+    android:viewportWidth="67.8718"
+    android:viewportHeight="54.5377">
+    <group
+        android:translateX="4.9586"
+        android:translateY="-11.0826">
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="5"
+            android:strokeLineJoin="round"
+            android:pathData="M39.389,13.769 L22.235,28.606 L6,28.606 L6,47.699 L21.989,47.699 L39.389,62.75 Z" />
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="4.5"
+            android:strokeLineCap="butt"
+            android:pathData="M-3.5711048,63.849108 L61.525648,12.853812" />
+    </group>
+</vector>

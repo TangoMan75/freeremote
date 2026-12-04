@@ -1,0 +1,1043 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="es" datatype="android" original="app/src/main/res/values/strings.xml">
+    <body>
+      <trans-unit id="app_name">
+        <source>FreeRemote</source>
+        <target>FreeRemote</target>
+      </trans-unit>
+      <trans-unit id="tab_devices">
+        <source>Devices</source>
+        <target>Dispositivos</target>
+      </trans-unit>
+      <trans-unit id="tab_remote">
+        <source>Remote</source>
+        <target>Mando</target>
+      </trans-unit>
+      <trans-unit id="tab_guide">
+        <source>TV guide</source>
+        <target>Guía TV</target>
+      </trans-unit>
+      <trans-unit id="tab_apps">
+        <source>Apps</source>
+        <target>Aplicaciones</target>
+      </trans-unit>
+      <trans-unit id="tab_touchpad">
+        <source>Touchpad</source>
+        <target>Panel táctil</target>
+      </trans-unit>
+      <trans-unit id="tab_options">
+        <source>Options</source>
+        <target>Opciones</target>
+      </trans-unit>
+      <trans-unit id="options_title">
+        <source>Options</source>
+        <target>Opciones</target>
+      </trans-unit>
+      <trans-unit id="options_caption">
+        <source>Choose how the app looks and behaves.</source>
+        <target>Elige el aspecto y el comportamiento de la aplicación.</target>
+      </trans-unit>
+      <trans-unit id="options_language">
+        <source>Language</source>
+        <target>Idioma</target>
+      </trans-unit>
+      <trans-unit id="options_language_hint">
+        <source>Choose the language used by the app.</source>
+        <target>Elige el idioma que usa la aplicación.</target>
+      </trans-unit>
+      <trans-unit id="language_english">
+        <source>English</source>
+        <target>Inglés</target>
+      </trans-unit>
+      <trans-unit id="language_french">
+        <source>French</source>
+        <target>Francés</target>
+      </trans-unit>
+      <trans-unit id="language_spanish">
+        <source>Spanish</source>
+        <target>Español</target>
+      </trans-unit>
+      <trans-unit id="options_theme">
+        <source>Theme</source>
+        <target>Tema</target>
+      </trans-unit>
+      <trans-unit id="options_theme_hint">
+        <source>Choose the app appearance.</source>
+        <target>Elige la apariencia de la aplicación.</target>
+      </trans-unit>
+      <trans-unit id="theme_device">
+        <source>Device theme</source>
+        <target>Tema del dispositivo</target>
+      </trans-unit>
+      <trans-unit id="theme_light">
+        <source>Light mode</source>
+        <target>Modo claro</target>
+      </trans-unit>
+      <trans-unit id="theme_dark">
+        <source>Dark mode</source>
+        <target>Modo oscuro</target>
+      </trans-unit>
+      <trans-unit id="connect">
+        <source>Connect</source>
+        <target>Conectar</target>
+      </trans-unit>
+      <trans-unit id="cancel">
+        <source>Cancel</source>
+        <target>Cancelar</target>
+      </trans-unit>
+      <trans-unit id="ok">
+        <source>OK</source>
+        <target>Aceptar</target>
+      </trans-unit>
+      <trans-unit id="send">
+        <source>Send</source>
+        <target>Enviar</target>
+      </trans-unit>
+      <trans-unit id="scan">
+        <source>Find devices</source>
+        <target>Buscar dispositivos</target>
+      </trans-unit>
+      <trans-unit id="abort_scan">
+        <source>Abort scan</source>
+        <target>Detener búsqueda</target>
+      </trans-unit>
+      <trans-unit id="status_ready">
+        <source>Ready</source>
+        <target>Listo</target>
+      </trans-unit>
+      <trans-unit id="status_scanning">
+        <source>Scanning…</source>
+        <target>Buscando…</target>
+      </trans-unit>
+      <trans-unit id="wifi_required">
+        <source>Wi-Fi connection required</source>
+        <target>Conexión Wi-Fi necesaria</target>
+      </trans-unit>
+      <trans-unit id="wifi_required_message">
+        <source>Connect the phone to the same Wi-Fi network as the TV or Freebox, then scan again.</source>
+        <target>Conecta el teléfono a la misma red Wi-Fi que el televisor o la Freebox y vuelve a buscar.</target>
+      </trans-unit>
+      <trans-unit id="pairing_code_title">
+        <source>Pairing code</source>
+        <target>Código de emparejamiento</target>
+      </trans-unit>
+      <trans-unit id="pairing_code_message">
+        <source>Enter the 6-character code shown on the TV.</source>
+        <target>Introduce el código de 6 caracteres que aparece en el televisor.</target>
+      </trans-unit>
+      <trans-unit id="freebox_code_title">
+        <source>Freebox remote code</source>
+        <target>Código del mando Freebox</target>
+      </trans-unit>
+      <trans-unit id="freebox_code_message">
+        <source>Enter the remote-control code configured on the Freebox.</source>
+        <target>Introduce el código de mando configurado en la Freebox.</target>
+      </trans-unit>
+      <trans-unit id="send_text_title">
+        <source>Send text</source>
+        <target>Enviar texto</target>
+      </trans-unit>
+      <trans-unit id="send_text_message">
+        <source>Text is typed on the Freebox Player through the Unicode HID report.</source>
+        <target>El texto se escribe en el Freebox Player mediante el informe HID Unicode.</target>
+      </trans-unit>
+      <trans-unit id="send_text_message_atv">
+        <source>Text is typed into the focused field on the Android TV.</source>
+        <target>El texto se escribe en el campo activo del Android TV.</target>
+      </trans-unit>
+      <trans-unit id="send_text_hint">
+        <source>Text to send</source>
+        <target>Texto que enviar</target>
+      </trans-unit>
+      <trans-unit id="freebox_apps_title">
+        <source>Freebox apps</source>
+        <target>Aplicaciones Freebox</target>
+      </trans-unit>
+      <trans-unit id="devices_info_title">
+        <source>Freeremote</source>
+        <target>Freeremote</target>
+      </trans-unit>
+      <trans-unit id="devices_info_caption">
+        <source>Ad-free Android TV and Freebox remote</source>
+        <target>Mando para Android TV y Freebox sin publicidad</target>
+      </trans-unit>
+      <trans-unit id="devices_show_log">
+        <source>Show log</source>
+        <target>Mostrar registro</target>
+      </trans-unit>
+      <trans-unit id="devices_hide_log">
+        <source>Hide log</source>
+        <target>Ocultar registro</target>
+      </trans-unit>
+      <trans-unit id="devices_empty">
+        <source>No devices yet. Tap Find devices.</source>
+        <target>Aún no hay dispositivos. Toca Buscar dispositivos.</target>
+      </trans-unit>
+      <trans-unit id="devices_none_online">
+        <source>No devices online. Check that the phone and TV/Freebox are on the same Wi-Fi.</source>
+        <target>No hay dispositivos en línea. Comprueba que el teléfono y el televisor/Freebox estén en la misma Wi-Fi.</target>
+      </trans-unit>
+      <trans-unit id="devices_found_count">
+        <source>Found %1$d device(s).</source>
+        <target>%1$d dispositivo(s) encontrado(s).</target>
+      </trans-unit>
+      <trans-unit id="devices_scan_progress">
+        <source>Scanning %1$d/%2$d probes, found %3$d device(s)</source>
+        <target>Analizando %1$d/%2$d, %3$d dispositivo(s) encontrado(s)</target>
+      </trans-unit>
+      <trans-unit id="devices_status_online">
+        <source>Online</source>
+        <target>En línea</target>
+      </trans-unit>
+      <trans-unit id="devices_status_connected">
+        <source>Connected</source>
+        <target>Conectado</target>
+      </trans-unit>
+      <trans-unit id="devices_status_unreachable">
+        <source>Unreachable</source>
+        <target>Inaccesible</target>
+      </trans-unit>
+      <trans-unit id="devices_delete_content_description">
+        <source>Delete %1$s</source>
+        <target>Eliminar %1$s</target>
+      </trans-unit>
+      <trans-unit id="device_delete_content_description">
+        <source>Delete device</source>
+        <target>Eliminar dispositivo</target>
+      </trans-unit>
+      <trans-unit id="devices_type_freebox_player">
+        <source>Freebox Player</source>
+        <target>Freebox Player</target>
+      </trans-unit>
+      <trans-unit id="devices_type_android_tv">
+        <source>Android TV</source>
+        <target>Android TV</target>
+      </trans-unit>
+      <trans-unit id="devices_type_freebox">
+        <source>Freebox</source>
+        <target>Freebox</target>
+      </trans-unit>
+      <trans-unit id="info_license">
+        <source>License</source>
+        <target>Licencia</target>
+      </trans-unit>
+      <trans-unit id="info_author">
+        <source>Author</source>
+        <target>Autor</target>
+      </trans-unit>
+      <trans-unit id="info_contact">
+        <source>Contact</source>
+        <target>Contacto</target>
+      </trans-unit>
+      <trans-unit id="info_website">
+        <source>Website</source>
+        <target>Sitio web</target>
+      </trans-unit>
+      <trans-unit id="info_github">
+        <source>GitHub</source>
+        <target>GitHub</target>
+      </trans-unit>
+      <trans-unit id="open_link_failed">
+        <source>Could not open %1$s</source>
+        <target>No se pudo abrir %1$s</target>
+      </trans-unit>
+      <trans-unit id="remote_repair">
+        <source>Re-pair</source>
+        <target>Reemparejar</target>
+      </trans-unit>
+      <trans-unit id="remote_code">
+        <source>Code</source>
+        <target>Código</target>
+      </trans-unit>
+      <trans-unit id="remote_select_device">
+        <source>Select a device in the Devices tab.</source>
+        <target>Selecciona un dispositivo en la pestaña Dispositivos.</target>
+      </trans-unit>
+      <trans-unit id="remote_code_required">
+        <source>Remote code required</source>
+        <target>Código del mando requerido</target>
+      </trans-unit>
+      <trans-unit id="remote_channel_unknown">
+        <source>Channel number unknown</source>
+        <target>Número de canal desconocido</target>
+      </trans-unit>
+      <trans-unit id="remote_tuning_channel">
+        <source>Tuning to channel %1$s</source>
+        <target>Cambiando al canal %1$s</target>
+      </trans-unit>
+      <trans-unit id="remote_tuning_name">
+        <source>Tuning to %1$s</source>
+        <target>Cambiando a %1$s</target>
+      </trans-unit>
+      <trans-unit id="remote_not_connected">
+        <source>Remote not connected yet</source>
+        <target>Mando no conectado</target>
+      </trans-unit>
+      <trans-unit id="remote_not_connected_short">
+        <source>Remote not connected</source>
+        <target>Mando no conectado</target>
+      </trans-unit>
+      <trans-unit id="remote_set_code_first">
+        <source>Set the remote code first</source>
+        <target>Define primero el código del mando</target>
+      </trans-unit>
+      <trans-unit id="remote_change_channel_failed">
+        <source>Could not change channel</source>
+        <target>No se pudo cambiar de canal</target>
+      </trans-unit>
+      <trans-unit id="remote_connecting">
+        <source>Connecting…</source>
+        <target>Conectando…</target>
+      </trans-unit>
+      <trans-unit id="remote_channel_list_unavailable">
+        <source>Channel list unavailable</source>
+        <target>Lista de canales no disponible</target>
+      </trans-unit>
+      <trans-unit id="remote_power">
+        <source>Power</source>
+        <target>Encendido</target>
+      </trans-unit>
+      <trans-unit id="remote_mute">
+        <source>Mute</source>
+        <target>Silencio</target>
+      </trans-unit>
+      <trans-unit id="remote_back">
+        <source>Back</source>
+        <target>Atrás</target>
+      </trans-unit>
+      <trans-unit id="remote_home">
+        <source>Home</source>
+        <target>Inicio</target>
+      </trans-unit>
+      <trans-unit id="remote_vol_down">
+        <source>Vol −</source>
+        <target>Vol −</target>
+      </trans-unit>
+      <trans-unit id="remote_vol_up">
+        <source>Vol +</source>
+        <target>Vol +</target>
+      </trans-unit>
+      <trans-unit id="remote_ch_down">
+        <source>Ch −</source>
+        <target>Canal −</target>
+      </trans-unit>
+      <trans-unit id="remote_ch_up">
+        <source>Ch +</source>
+        <target>Canal +</target>
+      </trans-unit>
+      <trans-unit id="remote_play_pause">
+        <source>Play/Pause</source>
+        <target>Reproducir/Pausa</target>
+      </trans-unit>
+      <trans-unit id="remote_rewind">
+        <source>Rewind</source>
+        <target>Rebobinar</target>
+      </trans-unit>
+      <trans-unit id="remote_fast_forward">
+        <source>Fast Forward</source>
+        <target>Avance rápido</target>
+      </trans-unit>
+      <trans-unit id="remote_record">
+        <source>Record</source>
+        <target>Grabar</target>
+      </trans-unit>
+      <trans-unit id="remote_menu">
+        <source>Menu</source>
+        <target>Menú</target>
+      </trans-unit>
+      <trans-unit id="remote_info">
+        <source>Info</source>
+        <target>Información</target>
+      </trans-unit>
+      <trans-unit id="remote_red">
+        <source>Red</source>
+        <target>Rojo</target>
+      </trans-unit>
+      <trans-unit id="remote_green">
+        <source>Green</source>
+        <target>Verde</target>
+      </trans-unit>
+      <trans-unit id="remote_yellow">
+        <source>Yellow</source>
+        <target>Amarillo</target>
+      </trans-unit>
+      <trans-unit id="remote_blue">
+        <source>Blue</source>
+        <target>Azul</target>
+      </trans-unit>
+      <trans-unit id="remote_search">
+        <source>Search</source>
+        <target>Buscar</target>
+      </trans-unit>
+      <trans-unit id="remote_settings">
+        <source>Settings</source>
+        <target>Ajustes</target>
+      </trans-unit>
+      <trans-unit id="remote_free">
+        <source>Free</source>
+        <target>Free</target>
+      </trans-unit>
+      <trans-unit id="remote_channel_list">
+        <source>Channel list</source>
+        <target>Lista de canales</target>
+      </trans-unit>
+      <trans-unit id="remote_av">
+        <source>AV</source>
+        <target>AV</target>
+      </trans-unit>
+      <trans-unit id="remote_numbers">
+        <source>Numbers</source>
+        <target>Números</target>
+      </trans-unit>
+      <trans-unit id="remote_navigation">
+        <source>Navigation</source>
+        <target>Navegación</target>
+      </trans-unit>
+      <trans-unit id="remote_volume_playback">
+        <source>Volume and playback</source>
+        <target>Volumen y reproducción</target>
+      </trans-unit>
+      <trans-unit id="remote_apps">
+        <source>Apps</source>
+        <target>Aplicaciones</target>
+      </trans-unit>
+      <trans-unit id="remote_send_text">
+        <source>Send text</source>
+        <target>Enviar texto</target>
+      </trans-unit>
+      <trans-unit id="remote_stop">
+        <source>Stop</source>
+        <target>Detener</target>
+      </trans-unit>
+      <trans-unit id="remote_ok">
+        <source>OK</source>
+        <target>OK</target>
+      </trans-unit>
+      <trans-unit id="remote_pairing_cancelled">
+        <source>Pairing cancelled. Tap Re-pair to try again.</source>
+        <target>Emparejamiento cancelado. Toca Reemparejar para intentarlo de nuevo.</target>
+      </trans-unit>
+      <trans-unit id="remote_code_saved">
+        <source>Code saved</source>
+        <target>Código guardado</target>
+      </trans-unit>
+      <trans-unit id="remote_code_store_failed">
+        <source>Code could not be stored securely; it will be asked again</source>
+        <target>No se pudo guardar el código de forma segura; se volverá a pedir</target>
+      </trans-unit>
+      <trans-unit id="remote_code_required_tap">
+        <source>Remote code required. Tap Code to set it.</source>
+        <target>Código del mando requerido. Toca Código para definirlo.</target>
+      </trans-unit>
+      <trans-unit id="remote_select_device_first">
+        <source>Select a device first</source>
+        <target>Selecciona primero un dispositivo</target>
+      </trans-unit>
+      <trans-unit id="remote_text_legacy_unavailable">
+        <source>Text input is not available on the legacy Freebox</source>
+        <target>La entrada de texto no está disponible en la Freebox antigua</target>
+      </trans-unit>
+      <trans-unit id="remote_app_unavailable">
+        <source>App launch is not available on this device</source>
+        <target>El lanzamiento de aplicaciones no está disponible en este dispositivo</target>
+      </trans-unit>
+      <trans-unit id="remote_app_links_atv">
+        <source>App links are only available on Android TV</source>
+        <target>Los enlaces de aplicaciones solo están disponibles en Android TV</target>
+      </trans-unit>
+      <trans-unit id="remote_key_failed">
+        <source>Could not send the key</source>
+        <target>No se pudo enviar la tecla</target>
+      </trans-unit>
+      <trans-unit id="remote_no_channels">
+        <source>No channel list loaded</source>
+        <target>No hay lista de canales cargada</target>
+      </trans-unit>
+      <trans-unit id="remote_channels">
+        <source>Channels</source>
+        <target>Canales</target>
+      </trans-unit>
+      <trans-unit id="remote_pairing_rejected">
+        <source>Pairing code rejected; try again</source>
+        <target>Código de emparejamiento rechazado; inténtalo de nuevo</target>
+      </trans-unit>
+      <trans-unit id="remote_paired_connecting">
+        <source>Paired. Connecting…</source>
+        <target>Emparejado. Conectando…</target>
+      </trans-unit>
+      <trans-unit id="remote_paired">
+        <source>Paired</source>
+        <target>Emparejado</target>
+      </trans-unit>
+      <trans-unit id="remote_connection_failed">
+        <source>Could not complete the connection</source>
+        <target>No se pudo completar la conexión</target>
+      </trans-unit>
+      <trans-unit id="remote_pairing_hint">
+        <source>6 hex characters</source>
+        <target>6 caracteres hexadecimales</target>
+      </trans-unit>
+      <trans-unit id="guide_no_guide">
+        <source>No guide loaded</source>
+        <target>No hay guía cargada</target>
+      </trans-unit>
+      <trans-unit id="guide_search_hint">
+        <source>Search shows or channels</source>
+        <target>Buscar programas o canales</target>
+      </trans-unit>
+      <trans-unit id="guide_clear_search">
+        <source>Clear search</source>
+        <target>Borrar búsqueda</target>
+      </trans-unit>
+      <trans-unit id="guide_sort_show">
+        <source>Show</source>
+        <target>Programa</target>
+      </trans-unit>
+      <trans-unit id="guide_sort_channel">
+        <source>Channel</source>
+        <target>Canal</target>
+      </trans-unit>
+      <trans-unit id="guide_sort_number">
+        <source>Number</source>
+        <target>Número</target>
+      </trans-unit>
+      <trans-unit id="guide_tune">
+        <source>Tune</source>
+        <target>Ver</target>
+      </trans-unit>
+      <trans-unit id="guide_no_device_selected">
+        <source>No device selected</source>
+        <target>Ningún dispositivo seleccionado</target>
+      </trans-unit>
+      <trans-unit id="guide_select_device">
+        <source>Select a device in the Devices tab, then come back to the TV guide.</source>
+        <target>Selecciona un dispositivo en la pestaña Dispositivos y vuelve a la guía TV.</target>
+      </trans-unit>
+      <trans-unit id="guide_ready">
+        <source>Ready to load the TV guide</source>
+        <target>Listo para cargar la guía TV</target>
+      </trans-unit>
+      <trans-unit id="guide_no_channel_list">
+        <source>No channel list loaded yet.</source>
+        <target>Aún no hay lista de canales cargada.</target>
+      </trans-unit>
+      <trans-unit id="guide_no_guide_loaded">
+        <source>No guide loaded yet.</source>
+        <target>Aún no hay guía cargada.</target>
+      </trans-unit>
+      <trans-unit id="guide_channel_number_unknown">
+        <source>Channel number unknown</source>
+        <target>Número de canal desconocido</target>
+      </trans-unit>
+      <trans-unit id="guide_no_description">
+        <source>No description available.</source>
+        <target>No hay descripción disponible.</target>
+      </trans-unit>
+      <trans-unit id="guide_no_programme">
+        <source>No programme information is available for this channel.</source>
+        <target>No hay información del programa para este canal.</target>
+      </trans-unit>
+      <trans-unit id="guide_tune_to">
+        <source>Tune to %1$s</source>
+        <target>Ver %1$s</target>
+      </trans-unit>
+      <trans-unit id="guide_next">
+        <source>Next %1$s</source>
+        <target>Siguiente: %1$s</target>
+      </trans-unit>
+      <trans-unit id="guide_add_favorite">
+        <source>☆ Add to favorite</source>
+        <target>☆ Añadir a favoritos</target>
+      </trans-unit>
+      <trans-unit id="guide_remove_favorite">
+        <source>★ Remove from favorite</source>
+        <target>★ Quitar de favoritos</target>
+      </trans-unit>
+      <trans-unit id="guide_added_favorites">
+        <source>Added to favorites</source>
+        <target>Añadido a favoritos</target>
+      </trans-unit>
+      <trans-unit id="guide_removed_favorites">
+        <source>Removed from favorites</source>
+        <target>Eliminado de favoritos</target>
+      </trans-unit>
+      <trans-unit id="guide_channel">
+        <source>CHANNEL</source>
+        <target>CANAL</target>
+      </trans-unit>
+      <trans-unit id="guide_live_now">
+        <source>LIVE NOW</source>
+        <target>EN DIRECTO</target>
+      </trans-unit>
+      <trans-unit id="guide_ending_now">
+        <source>Ending now</source>
+        <target>Termina ahora</target>
+      </trans-unit>
+      <trans-unit id="guide_up_next">
+        <source>UP NEXT</source>
+        <target>A CONTINUACIÓN</target>
+      </trans-unit>
+      <trans-unit id="guide_starts_in">
+        <source>Starts in %1$d min</source>
+        <target>Empieza en %1$d min</target>
+      </trans-unit>
+      <trans-unit id="guide_starting_now">
+        <source>Starting now</source>
+        <target>Empieza ahora</target>
+      </trans-unit>
+      <trans-unit id="guide_ended">
+        <source>ENDED</source>
+        <target>FINALIZADO</target>
+      </trans-unit>
+      <trans-unit id="guide_ended_label">
+        <source>Ended</source>
+        <target>Finalizado</target>
+      </trans-unit>
+      <trans-unit id="guide_loading_programmes">
+        <source>Loading programmes…</source>
+        <target>Cargando programas…</target>
+      </trans-unit>
+      <trans-unit id="guide_authorization_title">
+        <source>Freebox authorization</source>
+        <target>Autorización de Freebox</target>
+      </trans-unit>
+      <trans-unit id="guide_authorization_message">
+        <source>On the Freebox front panel, select OK to allow FreeRemote to read the TV guide. This is only needed once.</source>
+        <target>En el panel frontal de la Freebox, selecciona OK para permitir que FreeRemote lea la guía TV. Solo es necesario una vez.</target>
+      </trans-unit>
+      <trans-unit id="guide_authorization_cancelled">
+        <source>Authorization cancelled</source>
+        <target>Autorización cancelada</target>
+      </trans-unit>
+      <trans-unit id="guide_authorization_cancelled_try">
+        <source>Authorization cancelled. Pull down to try again.</source>
+        <target>Autorización cancelada. Desliza hacia abajo para intentarlo de nuevo.</target>
+      </trans-unit>
+      <trans-unit id="guide_waiting_authorization">
+        <source>Waiting for authorization on the Freebox…</source>
+        <target>Esperando la autorización en la Freebox…</target>
+      </trans-unit>
+      <trans-unit id="guide_android_tv_no_guide">
+        <source>Android TV has no guide over the remote protocol</source>
+        <target>Android TV no tiene guía mediante el protocolo remoto</target>
+      </trans-unit>
+      <trans-unit id="guide_android_tv_no_guide_detail">
+        <source>Android TV does not expose a TV guide over the remote protocol.</source>
+        <target>Android TV no expone una guía TV mediante el protocolo remoto.</target>
+      </trans-unit>
+      <trans-unit id="guide_no_channels">
+        <source>No channels found</source>
+        <target>No se encontraron canales</target>
+      </trans-unit>
+      <trans-unit id="guide_no_channel_list_available">
+        <source>No channel list available. Check that the Freebox is reachable on the local network.</source>
+        <target>No hay lista de canales disponible. Comprueba que la Freebox sea accesible en la red local.</target>
+      </trans-unit>
+      <trans-unit id="guide_no_channels_freebox_os">
+        <source>No channels found. Freebox OS (V6 or newer) is required.</source>
+        <target>No se encontraron canales. Se requiere Freebox OS (V6 o posterior).</target>
+      </trans-unit>
+      <trans-unit id="guide_error_check_network">
+        <source>\n\nCheck that the Freebox is reachable on the local network.</source>
+        <target>\n\nComprueba que la Freebox sea accesible en la red local.</target>
+      </trans-unit>
+      <trans-unit id="guide_error_freebox_os">
+        <source>\n\nThe TV guide needs a Freebox OS box (V6 or newer) authorized on its front panel.</source>
+        <target>\n\nLa guía TV necesita una Freebox OS (V6 o posterior) autorizada en su panel frontal.</target>
+      </trans-unit>
+      <trans-unit id="guide_error_network">
+        <source>%1$s. The TV guide needs Freebox OS (V6 or newer).</source>
+        <target>%1$s. La guía TV necesita Freebox OS (V6 o posterior).</target>
+      </trans-unit>
+      <trans-unit id="guide_error_denied">
+        <source>Authorization denied on the Freebox.</source>
+        <target>Autorización denegada en la Freebox.</target>
+      </trans-unit>
+      <trans-unit id="guide_error_timeout">
+        <source>Authorization timed out. Pull down to try again.</source>
+        <target>Se agotó el tiempo de autorización. Desliza hacia abajo para intentarlo de nuevo.</target>
+      </trans-unit>
+      <trans-unit id="guide_error_invalid_token">
+        <source>Authorization was revoked. Pull down and validate on the Freebox again.</source>
+        <target>La autorización fue revocada. Desliza hacia abajo y valida de nuevo en la Freebox.</target>
+      </trans-unit>
+      <trans-unit id="guide_error_ratelimited">
+        <source>Too many authorization attempts. Wait a moment and pull down to retry.</source>
+        <target>Demasiados intentos de autorización. Espera un momento y desliza hacia abajo para reintentar.</target>
+      </trans-unit>
+      <trans-unit id="guide_error_default">
+        <source>Freebox error</source>
+        <target>Error de Freebox</target>
+      </trans-unit>
+      <trans-unit id="guide_error_unexpected">
+        <source>Unexpected response from the Freebox</source>
+        <target>Respuesta inesperada de la Freebox</target>
+      </trans-unit>
+      <trans-unit id="guide_no_freebox_os_client">
+        <source>No Freebox OS client</source>
+        <target>No hay cliente de Freebox OS</target>
+      </trans-unit>
+      <trans-unit id="fbx_server_not_found">
+        <source>Freebox server not found</source>
+        <target>Servidor Freebox no encontrado</target>
+      </trans-unit>
+      <trans-unit id="fbx_server_not_reachable">
+        <source>Freebox server not reachable</source>
+        <target>Servidor Freebox no accesible</target>
+      </trans-unit>
+      <trans-unit id="fbx_server_timed_out">
+        <source>Freebox server timed out</source>
+        <target>Se agotó el tiempo del servidor Freebox</target>
+      </trans-unit>
+      <trans-unit id="fbx_server_unreachable">
+        <source>Freebox server unreachable</source>
+        <target>Servidor Freebox inaccesible</target>
+      </trans-unit>
+      <trans-unit id="guide_error_load">
+        <source>Could not load the TV guide</source>
+        <target>No se pudo cargar la guía TV</target>
+      </trans-unit>
+      <trans-unit id="guide_favorite_empty">
+        <source>No favorite channels in this guide.</source>
+        <target>No hay canales favoritos en esta guía.</target>
+      </trans-unit>
+      <trans-unit id="guide_no_favorite_match">
+        <source>No favorite channel matches "%1$s".</source>
+        <target>Ningún canal favorito coincide con «%1$s».</target>
+      </trans-unit>
+      <trans-unit id="guide_no_channel_match">
+        <source>No channel matches "%1$s".</source>
+        <target>Ningún canal coincide con «%1$s».</target>
+      </trans-unit>
+      <trans-unit id="guide_live_channel">
+        <source>Live channel</source>
+        <target>Canal en directo</target>
+      </trans-unit>
+      <trans-unit id="guide_channel_number_only">
+        <source>Channel %1$s</source>
+        <target>Canal %1$s</target>
+      </trans-unit>
+      <trans-unit id="guide_channel_line">
+        <source>Channel %1$s · %2$s</source>
+        <target>Canal %1$s · %2$s</target>
+      </trans-unit>
+      <trans-unit id="guide_min_left">
+        <source>%1$d min left</source>
+        <target>Quedan %1$d min</target>
+      </trans-unit>
+      <trans-unit id="guide_duration_min">
+        <source>%1$d min</source>
+        <target>%1$d min</target>
+      </trans-unit>
+      <trans-unit id="guide_duration_hours">
+        <source>%1$d h</source>
+        <target>%1$d h</target>
+      </trans-unit>
+      <trans-unit id="guide_duration_hours_min">
+        <source>%1$d h %2$d min</source>
+        <target>%1$d h %2$d min</target>
+      </trans-unit>
+      <trans-unit id="guide_favorites_on">
+        <source>Favorites filter on</source>
+        <target>Filtro de favoritos activado</target>
+      </trans-unit>
+      <trans-unit id="guide_favorites_off">
+        <source>Favorites filter off</source>
+        <target>Filtro de favoritos desactivado</target>
+      </trans-unit>
+      <trans-unit id="guide_favorite">
+        <source>★ Favorites</source>
+        <target>★ Favoritos</target>
+      </trans-unit>
+      <trans-unit id="guide_favorite_short">
+        <source>★ Favorite</source>
+        <target>★ Favorito</target>
+      </trans-unit>
+      <trans-unit id="apps_select_device">
+        <source>Select a device in the Devices tab to see its apps.</source>
+        <target>Selecciona un dispositivo en la pestaña Dispositivos para ver sus aplicaciones.</target>
+      </trans-unit>
+      <trans-unit id="apps_unavailable_legacy">
+        <source>App launch is not available on this device. The legacy Freebox HTTP remote exposes channels and remote keys only.</source>
+        <target>El lanzamiento de aplicaciones no está disponible en este dispositivo. El mando HTTP de la Freebox antigua solo expone canales y teclas del mando.</target>
+      </trans-unit>
+      <trans-unit id="apps_section_freebox">
+        <source>Freebox Player apps</source>
+        <target>Aplicaciones de Freebox Player</target>
+      </trans-unit>
+      <trans-unit id="apps_section_android">
+        <source>Android TV shortcuts</source>
+        <target>Accesos directos de Android TV</target>
+      </trans-unit>
+      <trans-unit id="apps_other">
+        <source>Other</source>
+        <target>Otros</target>
+      </trans-unit>
+      <trans-unit id="apps_open_link">
+        <source>Open app link…</source>
+        <target>Abrir enlace de aplicación…</target>
+      </trans-unit>
+      <trans-unit id="apps_no_app_list">
+        <source>Android TV does not publish its installed-app list over the remote protocol. Use an app link such as https://… or app://… to open another app.</source>
+        <target>Android TV no publica la lista de aplicaciones instaladas mediante el protocolo remoto. Usa un enlace de aplicación como https://… o app://… para abrir otra aplicación.</target>
+      </trans-unit>
+      <trans-unit id="apps_dialog_open_link">
+        <source>Open app link</source>
+        <target>Abrir enlace de aplicación</target>
+      </trans-unit>
+      <trans-unit id="apps_dialog_message">
+        <source>The Android TV opens the app registered for this URL.</source>
+        <target>El Android TV abre la aplicación registrada para esta URL.</target>
+      </trans-unit>
+      <trans-unit id="apps_enter_link">
+        <source>Enter an app link</source>
+        <target>Introduce un enlace de aplicación</target>
+      </trans-unit>
+      <trans-unit id="apps_status_select_device">
+        <source>Select a device in the Devices tab, then come back to the Apps tab.</source>
+        <target>Selecciona un dispositivo en la pestaña Dispositivos y vuelve a la pestaña Aplicaciones.</target>
+      </trans-unit>
+      <trans-unit id="apps_status_unavailable_legacy">
+        <source>App launch is not available on the legacy Freebox.</source>
+        <target>El lanzamiento de aplicaciones no está disponible en la Freebox antigua.</target>
+      </trans-unit>
+      <trans-unit id="app_tv">
+        <source>TV</source>
+        <target>TV</target>
+      </trans-unit>
+      <trans-unit id="app_replay">
+        <source>Replay</source>
+        <target>Replay</target>
+      </trans-unit>
+      <trans-unit id="app_videoclub">
+        <source>Videoclub</source>
+        <target>Videoclub</target>
+      </trans-unit>
+      <trans-unit id="app_tv_guide">
+        <source>TV guide</source>
+        <target>Guía TV</target>
+      </trans-unit>
+      <trans-unit id="app_tv_records">
+        <source>TV records</source>
+        <target>Grabaciones TV</target>
+      </trans-unit>
+      <trans-unit id="app_file_browser">
+        <source>File browser</source>
+        <target>Explorador de archivos</target>
+      </trans-unit>
+      <trans-unit id="app_radios">
+        <source>Radios</source>
+        <target>Radios</target>
+      </trans-unit>
+      <trans-unit id="app_canal_vod">
+        <source>Canal VOD</source>
+        <target>Canal VOD</target>
+      </trans-unit>
+      <trans-unit id="app_pip">
+        <source>Picture-in-picture</source>
+        <target>Imagen en imagen</target>
+      </trans-unit>
+      <trans-unit id="app_live_tv">
+        <source>Live TV</source>
+        <target>TV en directo</target>
+      </trans-unit>
+      <trans-unit id="app_recordings">
+        <source>Recordings</source>
+        <target>Grabaciones</target>
+      </trans-unit>
+      <trans-unit id="app_settings">
+        <source>Settings</source>
+        <target>Ajustes</target>
+      </trans-unit>
+      <trans-unit id="app_youtube">
+        <source>YouTube</source>
+        <target>YouTube</target>
+      </trans-unit>
+      <trans-unit id="app_netflix">
+        <source>Netflix</source>
+        <target>Netflix</target>
+      </trans-unit>
+      <trans-unit id="app_prime_video">
+        <source>Prime Video</source>
+        <target>Prime Video</target>
+      </trans-unit>
+      <trans-unit id="app_disney_plus">
+        <source>Disney+</source>
+        <target>Disney+</target>
+      </trans-unit>
+      <trans-unit id="app_spotify">
+        <source>Spotify</source>
+        <target>Spotify</target>
+      </trans-unit>
+      <trans-unit id="app_plex">
+        <source>Plex</source>
+        <target>Plex</target>
+      </trans-unit>
+      <trans-unit id="app_youtube_music">
+        <source>YouTube Music</source>
+        <target>YouTube Music</target>
+      </trans-unit>
+      <trans-unit id="app_google_play">
+        <source>Google Play</source>
+        <target>Google Play</target>
+      </trans-unit>
+      <trans-unit id="apps_link_hint">
+        <source>https://… or app://…</source>
+        <target>https://… o app://…</target>
+      </trans-unit>
+      <trans-unit id="touchpad_keyboard">
+        <source>Keyboard</source>
+        <target>Teclado</target>
+      </trans-unit>
+      <trans-unit id="touchpad_move_up">
+        <source>Move up</source>
+        <target>Mover arriba</target>
+      </trans-unit>
+      <trans-unit id="touchpad_move_left">
+        <source>Move left</source>
+        <target>Mover a la izquierda</target>
+      </trans-unit>
+      <trans-unit id="touchpad_move_down">
+        <source>Move down</source>
+        <target>Mover abajo</target>
+      </trans-unit>
+      <trans-unit id="touchpad_move_right">
+        <source>Move right</source>
+        <target>Mover a la derecha</target>
+      </trans-unit>
+      <trans-unit id="touchpad_zoom_out">
+        <source>Zoom out</source>
+        <target>Alejar</target>
+      </trans-unit>
+      <trans-unit id="touchpad_zoom_in">
+        <source>Zoom in</source>
+        <target>Acercar</target>
+      </trans-unit>
+      <trans-unit id="touchpad_zoom_unavailable">
+        <source>Zoom is not available on the legacy Freebox</source>
+        <target>El zoom no está disponible en la Freebox antigua</target>
+      </trans-unit>
+      <trans-unit id="touchpad_select_device">
+        <source>Select a device in the Devices tab, then come back to the Touchpad tab.</source>
+        <target>Selecciona un dispositivo en la pestaña Dispositivos y vuelve al panel táctil.</target>
+      </trans-unit>
+      <trans-unit id="touchpad_connect_device">
+        <source>Connect to the device to use the touchpad.</source>
+        <target>Conecta el dispositivo para usar el panel táctil.</target>
+      </trans-unit>
+      <trans-unit id="touchpad_no_device">
+        <source>No device selected</source>
+        <target>Ningún dispositivo seleccionado</target>
+      </trans-unit>
+      <trans-unit id="touchpad_panel">
+        <source>Touch panel</source>
+        <target>Panel táctil</target>
+      </trans-unit>
+      <trans-unit id="status_no_device_selected">
+        <source>No device selected</source>
+        <target>Ningún dispositivo seleccionado</target>
+      </trans-unit>
+      <trans-unit id="status_connected">
+        <source>Connected</source>
+        <target>Conectado</target>
+      </trans-unit>
+      <trans-unit id="status_device">
+        <source>Device</source>
+        <target>Dispositivo</target>
+      </trans-unit>
+      <trans-unit id="status_waiting_player">
+        <source>Waiting for player</source>
+        <target>Esperando al reproductor</target>
+      </trans-unit>
+      <trans-unit id="status_loading_channels">
+        <source>Loading channels…</source>
+        <target>Cargando canales…</target>
+      </trans-unit>
+      <trans-unit id="status_no_channel_list">
+        <source>No channel list available</source>
+        <target>No hay lista de canales disponible</target>
+      </trans-unit>
+      <trans-unit id="status_channels_one">
+        <source>1 channel</source>
+        <target>1 canal</target>
+      </trans-unit>
+      <trans-unit id="status_channels_many">
+        <source>%1$d channels</source>
+        <target>%1$d canales</target>
+      </trans-unit>
+      <trans-unit id="status_connection_lost">
+        <source>Connection lost</source>
+        <target>Conexión perdida</target>
+      </trans-unit>
+      <trans-unit id="devices_type_hid">
+        <source>HID</source>
+        <target>HID</target>
+      </trans-unit>
+      <trans-unit id="atv_connecting_pairing">
+        <source>Connecting for pairing…</source>
+        <target>Conectando para el emparejamiento…</target>
+      </trans-unit>
+      <trans-unit id="atv_certificate_unusable">
+        <source>TV did not present a usable certificate</source>
+        <target>El televisor no presentó un certificado utilizable</target>
+      </trans-unit>
+      <trans-unit id="atv_pairing_handshake">
+        <source>Pairing handshake…</source>
+        <target>Negociación del emparejamiento…</target>
+      </trans-unit>
+      <trans-unit id="atv_pairing_closed">
+        <source>Pairing connection closed</source>
+        <target>Conexión de emparejamiento cerrada</target>
+      </trans-unit>
+      <trans-unit id="atv_pairing_failed_status">
+        <source>Pairing failed with status %1$d</source>
+        <target>Error de emparejamiento con estado %1$d</target>
+      </trans-unit>
+      <trans-unit id="atv_pairing_options_unsupported">
+        <source>TV pairing options are not supported</source>
+        <target>Las opciones de emparejamiento del televisor no son compatibles</target>
+      </trans-unit>
+      <trans-unit id="atv_pairing_cancelled">
+        <source>Pairing cancelled</source>
+        <target>Emparejamiento cancelado</target>
+      </trans-unit>
+      <trans-unit id="atv_pairing_data_missing">
+        <source>Pairing data is missing; pair again</source>
+        <target>Faltan los datos de emparejamiento; vuelve a emparejar</target>
+      </trans-unit>
+      <trans-unit id="atv_connecting_remote">
+        <source>Connecting to remote…</source>
+        <target>Conectando al mando…</target>
+      </trans-unit>
+      <trans-unit id="atv_remote_closed">
+        <source>Remote connection closed</source>
+        <target>Conexión remota cerrada</target>
+      </trans-unit>
+      <trans-unit id="atv_code_length">
+        <source>Code must be 6 hex characters</source>
+        <target>El código debe tener 6 caracteres hexadecimales</target>
+      </trans-unit>
+      <trans-unit id="atv_code_hex">
+        <source>Code must be hexadecimal</source>
+        <target>El código debe ser hexadecimal</target>
+      </trans-unit>
+      <trans-unit id="hid_connecting">
+        <source>Connecting to Freebox Player…</source>
+        <target>Conectando al Freebox Player…</target>
+      </trans-unit>
+      <trans-unit id="hid_registering">
+        <source>Registering remote…</source>
+        <target>Registrando el mando…</target>
+      </trans-unit>
+      <trans-unit id="hid_player_closed_connection">
+        <source>The Freebox Player closed the connection</source>
+        <target>El Freebox Player cerró la conexión</target>
+      </trans-unit>
+      <trans-unit id="hid_player_closed_remote">
+        <source>The Freebox Player closed the remote</source>
+        <target>El Freebox Player cerró el mando</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

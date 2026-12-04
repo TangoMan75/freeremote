@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FreeRemote — Ad-free Android remote for Freebox and Android TV</title>
+  <meta name="description" content="FreeRemote turns an Android phone into an ad-free remote for Android TV, Freebox Player and legacy Freebox boxes, with automatic discovery, a TV guide, app shortcuts and touchpad input.">
+  <meta name="theme-color" content="#080b10">
+  <link rel="canonical" href="https://tangoman75.github.io/freeremote/">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="FreeRemote — One phone. Every box.">
+  <meta property="og:description" content="An ad-free Android remote for Android TV, Freebox Player and legacy Freebox boxes. Native protocols, a TV guide, app shortcuts and touchpad input.">
+  <meta property="og:url" content="https://tangoman75.github.io/freeremote/">
+  <meta property="og:image" content="https://tangoman75.github.io/freeremote/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="FreeRemote wordmark beside a phone showing the connected Freebox Player remote.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="FreeRemote — One phone. Every box.">
+  <meta name="twitter:description" content="An ad-free Android remote for Android TV, Freebox Player and legacy Freebox boxes.">
+  <meta name="twitter:image" content="https://tangoman75.github.io/freeremote/assets/og.png">
+
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "FreeRemote",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Android 7.0 or later",
+    "description": "An ad-free Android remote for Android TV, Freebox Player and legacy Freebox boxes, with discovery, a TV guide, app shortcuts and touchpad input.",
+    "codeRepository": "https://github.com/TangoMan75/freeremote",
+    "license": "https://opensource.org/licenses/MIT",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "author": {
+      "@type": "Person",
+      "name": "Matthias Morin",
+      "url": "https://tangoman.io"
+    }
+  }
+  </script>
+</head>
+<body>
+  <svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-radar" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2"/><path d="M12 4a8 8 0 1 1-8 8"/><path d="M12 7.5a4.5 4.5 0 1 1-4.5 4.5"/><path d="M12 12 5.3 5.3"/></symbol>
+    <symbol id="i-keypad" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="i-pointer" viewBox="0 0 24 24"><path d="m5 3 13 8-5.6 1.4L9.8 18 5 3Z"/><path d="m13 13 4.5 7"/></symbol>
+    <symbol id="i-guide" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 9h4M7 13h7M7 17h5"/><path d="M16 9h1M16 13h1"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8 7.5 9.5 4.3-1.5 7.5-4.9 7.5-9.5V6L12 3Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="shell header-inner">
+      <a class="brand" href="#top" aria-label="FreeRemote home">
+        <img src="assets/logo.svg" width="38" height="38" alt="">
+        <span>FreeRemote</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary">
+        <a href="#screens">Screens</a>
+        <a href="#features">Features</a>
+        <a href="#protocols">Protocols</a>
+        <a href="#install">Install</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-header" href="https://github.com/TangoMan75/freeremote" target="_blank" rel="noopener">
+          GitHub
+          <svg class="icon icon-sm" aria-hidden="true" focusable="false"><use href="#i-external"/></svg>
+        </a>
+        <details class="mobile-menu">
+          <summary aria-label="Open navigation menu">
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg>
+          </summary>
+          <nav aria-label="Mobile">
+            <a href="#screens">Screens</a>
+            <a href="#features">Features</a>
+            <a href="#protocols">Protocols</a>
+            <a href="#install">Install</a>
+            <a href="#usage">Usage</a>
+            <a href="https://github.com/TangoMan75/freeremote" target="_blank" rel="noopener">GitHub</a>
+          </nav>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="shell hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="pulse" aria-hidden="true"></span> Android remote · Freebox · Android TV</p>
+          <h1 id="hero-title">One phone.<br><span>Every box.</span></h1>
+          <p class="lead">FreeRemote turns your Android phone into an ad-free remote for Android TV, Freebox Player and legacy Freebox boxes — with automatic discovery, a TV guide, app shortcuts and touchpad input.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#screens">
+              See it in action
+              <svg class="icon icon-sm" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg>
+            </a>
+            <a class="btn btn-secondary" href="#install">Build from source</a>
+          </div>
+          <ul class="proof">
+            <li><strong>0</strong><span>ads or trackers</span></li>
+            <li><strong>4</strong><span>native protocols</span></li>
+            <li><strong>7.0+</strong><span>Android version</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <div class="phone phone-hero">
+            <img src="assets/screenshot-remote.png" width="1080" height="2290" alt="The FreeRemote Remote tab connected to a Freebox Player, showing power, number and navigation keys." fetchpriority="high">
+          </div>
+          <span class="float-chip chip-one">Remote v2</span>
+          <span class="float-chip chip-two">UDP 24322</span>
+          <span class="float-chip chip-three"><span class="live-dot" aria-hidden="true"></span> Connected</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="works-strip" aria-label="Supported targets">
+      <div class="shell works-inner">
+        <p class="strip-label">Speaks the native protocol of</p>
+        <ul class="works-list">
+          <li>Android TV <span>Remote v2</span></li>
+          <li>Freebox Player <span>HID over RUDP</span></li>
+          <li>Freebox V5 / Crystal <span>HTTP remote</span></li>
+          <li>Freebox OS <span>TV guide</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section features" id="features" aria-labelledby="features-title">
+      <div class="shell">
+        <div class="section-head reveal">
+          <p class="kicker">Why FreeRemote</p>
+          <h2 id="features-title">Built for the boxes you already own.</h2>
+          <p>No cloud relay and no vendor account. The app speaks each device's own protocol over your local network, then gets out of the way.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-radar"/></svg></div>
+            <h3>Finds the box for you</h3>
+            <p>mDNS discovery plus a subnet fallback probes UDP 24322 and TCP 6466, so devices still appear when multicast is filtered. Remembered addresses are checked first.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-keypad"/></svg></div>
+            <h3>Android TV, paired properly</h3>
+            <p>Pair with the six-character code on the TV. Each install gets its own client certificate, and the TV certificate is pinned after pairing.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-pointer"/></svg></div>
+            <h3>Freebox Player HID</h3>
+            <p>A native RUDP transport drives the full HID key set, a relative pointer, Unicode text entry, keep-alive pings and retransmission with backoff.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-guide"/></svg></div>
+            <h3>A TV guide that tunes</h3>
+            <p>Load the Freebox OS EPG, read full programme details, search and sort, mark favourites and change channel without leaving the show view.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-grid"/></svg></div>
+            <h3>Apps and a real touchpad</h3>
+            <p>Launch Freebox Player apps or any custom deep link. Drag to move the pointer, tap to click, nudge with arrows, send text and zoom.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-shield"/></svg></div>
+            <h3>Private by default</h3>
+            <p>No ads, analytics, crash reporting or billing. Only four normal network permissions, AES/GCM-encrypted credentials and no app-data backup.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section screens" id="screens" aria-labelledby="screens-title">
+      <div class="shell">
+        <div class="section-head reveal">
+          <p class="kicker">Real screens</p>
+          <h2 id="screens-title">Every screen, in your pocket.</h2>
+          <p>Captured from the app running on a OnePlus Nord, connected to a Freebox Player over the local network. Tap any screen to enlarge it.</p>
+        </div>
+
+        <div class="screen-grid">
+          <figure class="screen-card reveal">
+            <a class="screen-link" href="assets/screenshot-devices.png" target="_blank" rel="noopener" data-lightbox data-title="Devices — Finds what is on your network" aria-label="Enlarge the Devices screenshot">
+              <div class="phone phone-small">
+                <img src="assets/screenshot-devices.png" width="1080" height="2290" loading="lazy" alt="FreeRemote Devices tab showing one connected Freebox Player and the project information card.">
+              </div>
+              <span class="zoom-badge" aria-hidden="true">View</span>
+            </a>
+            <figcaption>
+              <span class="screen-kicker">01 · Devices</span>
+              <h3>Finds what is on your network</h3>
+              <p>One connected Freebox Player, found automatically. Saved devices are checked before a full scan. The address is redacted to a demo IP.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="screen-card reveal">
+            <a class="screen-link" href="assets/screenshot-apps.png" target="_blank" rel="noopener" data-lightbox data-title="Apps — Launch the box apps you use" aria-label="Enlarge the Apps screenshot">
+              <div class="phone phone-small">
+                <img src="assets/screenshot-apps.png" width="1080" height="2290" loading="lazy" alt="FreeRemote Apps tab showing Freebox Player shortcuts for TV, Replay, Videoclub, Netflix, YouTube and more.">
+              </div>
+              <span class="zoom-badge" aria-hidden="true">View</span>
+            </a>
+            <figcaption>
+              <span class="screen-kicker">02 · Apps</span>
+              <h3>Your box apps, one tap away</h3>
+              <p>Open TV, Replay, Videoclub, Netflix, YouTube and the rest of the Freebox Player keys — or send a custom deep link.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="screen-card reveal">
+            <a class="screen-link" href="assets/screenshot-touchpad.png" target="_blank" rel="noopener" data-lightbox data-title="Touchpad — Pointer, keyboard and zoom" aria-label="Enlarge the Touchpad screenshot">
+              <div class="phone phone-small">
+                <img src="assets/screenshot-touchpad.png" width="1080" height="2290" loading="lazy" alt="FreeRemote Touchpad tab with a large pointer pad, keyboard button, arrow controls and zoom buttons.">
+              </div>
+              <span class="zoom-badge" aria-hidden="true">View</span>
+            </a>
+            <figcaption>
+              <span class="screen-kicker">03 · Touchpad</span>
+              <h3>Point, click, type and zoom</h3>
+              <p>Drag to move, tap to click, nudge with the arrows, type with the keyboard button and zoom with + or −.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="screen-card reveal">
+            <a class="screen-link" href="assets/screenshot-options.png" target="_blank" rel="noopener" data-lightbox data-title="Options — Language and theme" aria-label="Enlarge the Options screenshot">
+              <div class="phone phone-small">
+                <img src="assets/screenshot-options.png" width="1080" height="2290" loading="lazy" alt="FreeRemote Options tab with English, French and Spanish language choices and device, light and dark theme options.">
+              </div>
+              <span class="zoom-badge" aria-hidden="true">View</span>
+            </a>
+            <figcaption>
+              <span class="screen-kicker">04 · Options</span>
+              <h3>Speaks your language</h3>
+              <p>Switch between English, French and Spanish, and choose the device theme, light mode or dark mode. The app remembers the choice.</p>
+            </figcaption>
+          </figure>
+        </div>
+
+        <p class="gallery-note">Screenshots from FreeRemote 1.0.0 on Android 12. Device address redacted to a demo IP.</p>
+      </div>
+    </section>
+
+    <section class="section protocols" id="protocols" aria-labelledby="protocols-title">
+      <div class="protocol-glow" aria-hidden="true"></div>
+      <div class="shell protocols-inner">
+        <div class="protocols-copy reveal">
+          <p class="kicker">Under the hood</p>
+          <h2 id="protocols-title">Four protocols. No cloud in the middle.</h2>
+          <p>FreeRemote talks directly to the box on your LAN. Pairing, key events, the guide and text entry all stay on your network.</p>
+          <p class="protocol-note">No account, no relay, no vendor service.</p>
+        </div>
+
+        <div class="protocol-list">
+          <article class="protocol-row reveal">
+            <span class="protocol-num">01</span>
+            <div>
+              <h3>Android TV Remote v2</h3>
+              <p>Six-character pairing, mutual TLS, pinned TV certificate, key events, app-link launch and input-method text entry.</p>
+            </div>
+            <span class="protocol-chip">TCP 6466</span>
+          </article>
+          <article class="protocol-row reveal">
+            <span class="protocol-num">02</span>
+            <div>
+              <h3>Freebox Player HID</h3>
+              <p>RUDP over UDP 24322 with a full keyboard and consumer-control key set, a relative mouse report and Unicode text.</p>
+            </div>
+            <span class="protocol-chip">UDP 24322</span>
+          </article>
+          <article class="protocol-row reveal">
+            <span class="protocol-num">03</span>
+            <div>
+              <h3>Legacy Freebox HTTP</h3>
+              <p>Discover Freebox V5 and Crystal boxes, authenticate with the remote code, then send key commands and list channels.</p>
+            </div>
+            <span class="protocol-chip">HTTP</span>
+          </article>
+          <article class="protocol-row reveal">
+            <span class="protocol-num">04</span>
+            <div>
+              <h3>Freebox OS TV API</h3>
+              <p>Read the EPG from <code>/api/v6/tv/epg</code> after a one-time authorization on the box front panel.</p>
+            </div>
+            <span class="protocol-chip">/api/v6</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section install" id="install" aria-labelledby="install-title">
+      <div class="shell install-grid">
+        <div class="install-copy reveal">
+          <p class="kicker">Build from source</p>
+          <h2 id="install-title">Three commands to a working remote.</h2>
+          <p>The app is a plain Android project built with the Gradle wrapper. Point it at your SDK, build the APK and install it over ADB.</p>
+
+          <ul class="prereqs" aria-label="Build prerequisites">
+            <li>JDK 17+</li>
+            <li>Android SDK 36</li>
+            <li>Build-tools 36.0.0</li>
+            <li>GNU Make</li>
+            <li>adb</li>
+          </ul>
+
+          <p class="install-note">Set <code>ANDROID_HOME</code>, or let the Make targets create <code>local.properties</code> from <code>ANDROID_HOME</code> or <code>ANDROID_SDK_ROOT</code>.</p>
+        </div>
+
+        <div class="code-card reveal">
+          <div class="code-head">
+            <span>terminal</span>
+            <button class="copy-btn" type="button" data-copy-target="#install-code">
+              <svg class="icon icon-sm" aria-hidden="true" focusable="false"><use href="#i-copy"/></svg>
+              <span>Copy</span>
+            </button>
+          </div>
+          <pre><code id="install-code">git clone git@github.com:TangoMan75/freeremote.git
+cd freeremote
+make install</code></pre>
+          <p class="code-foot">Need a signed build? <code>make release</code> builds, signs and verifies the release APK.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section usage" id="usage" aria-labelledby="usage-title">
+      <div class="shell">
+        <div class="section-head reveal">
+          <p class="kicker">Getting started</p>
+          <h2 id="usage-title">From install to first key press.</h2>
+          <p>Keep the phone and the box on the same Wi-Fi or LAN. The first launch does the rest.</p>
+        </div>
+
+        <div class="usage-grid">
+          <ol class="steps">
+            <li class="reveal">
+              <span class="step-num" aria-hidden="true">01</span>
+              <div>
+                <h3>Join the same network</h3>
+                <p>Connect the phone and the TV or Freebox to the same Wi-Fi or LAN. If Wi-Fi is off, the app warns you and retries when it returns.</p>
+              </div>
+            </li>
+            <li class="reveal">
+              <span class="step-num" aria-hidden="true">02</span>
+              <div>
+                <h3>Open Devices</h3>
+                <p>Remembered addresses are checked first. If none are online, FreeRemote scans for Freebox Player on 24322 and Android TV on 6466.</p>
+              </div>
+            </li>
+            <li class="reveal">
+              <span class="step-num" aria-hidden="true">03</span>
+              <div>
+                <h3>Pick your target</h3>
+                <p>Android TV asks for the six-character code on screen. Freebox Player needs no code. A legacy Freebox uses the remote code configured on the box.</p>
+              </div>
+            </li>
+            <li class="reveal">
+              <span class="step-num" aria-hidden="true">04</span>
+              <div>
+                <h3>Authorize the guide once</h3>
+                <p>Select OK on the Freebox front panel the first time the guide loads. Then tune, search, favourite, launch apps or switch to the touchpad.</p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="compat reveal">
+            <table>
+              <caption>What each target supports</caption>
+              <thead>
+                <tr><th scope="col">Target</th><th scope="col">Remote</th><th scope="col">Guide</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Android TV</th>
+                  <td><span class="yes">✓</span> Full Remote v2 keypad, apps and text entry</td>
+                  <td><span class="no">—</span> No EPG endpoint</td>
+                </tr>
+                <tr>
+                  <th scope="row">Freebox Player V6 / Mini</th>
+                  <td><span class="yes">✓</span> HID keypad and pointer</td>
+                  <td><span class="no">—</span> No EPG endpoint</td>
+                </tr>
+                <tr>
+                  <th scope="row">Freebox V5 / Crystal</th>
+                  <td><span class="yes">✓</span> HTTP keypad after remote-code login</td>
+                  <td><span class="no">—</span> Channel list only</td>
+                </tr>
+              </tbody>
+            </table>
+            <p class="compat-note">The full guide reads the Freebox OS EPG when the box exposes it. Colour keys are not defined by the Freebox Player HID key table.</p>
+          </div>
+        </div>
+
+        <aside class="status-note reveal" aria-labelledby="status-title">
+          <div class="status-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></div>
+          <div>
+            <h3 id="status-title">Honest status</h3>
+            <p>Build, lint, unit tests and the signed release all pass. HID control has been exercised against a physical Freebox Player V6. Android TV pairing, text entry, the legacy HTTP remote and the live EPG flow have not been tested on physical hardware in the development environment.</p>
+            <a href="https://github.com/TangoMan75/freeremote#readme" target="_blank" rel="noopener">Read the full validation notes and limitations&nbsp;<span aria-hidden="true">↗</span></a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section privacy" aria-labelledby="privacy-title">
+      <div class="shell privacy-inner">
+        <div class="privacy-copy reveal">
+          <p class="kicker">Privacy</p>
+          <h2 id="privacy-title">Nothing to phone home about.</h2>
+          <p>No ads, no analytics, no crash reporting, no billing and no Firebase. The only network traffic is the traffic your remote sends to your own box.</p>
+        </div>
+        <ul class="privacy-stats">
+          <li class="reveal"><strong>0</strong><span>ads, analytics or trackers</span></li>
+          <li class="reveal"><strong>4</strong><span>normal network permissions</span></li>
+          <li class="reveal"><strong>AES/GCM</strong><span>credentials encrypted at rest</span></li>
+          <li class="reveal"><strong>Off</strong><span>app-data backup and extraction</span></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="#top" aria-label="FreeRemote home">
+            <img src="assets/logo.svg" width="38" height="38" alt="">
+            <span>FreeRemote</span>
+          </a>
+          <p>An ad-free Android remote for Android TV, Freebox Player and legacy Freebox boxes.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Project</h3>
+          <a href="https://github.com/TangoMan75/freeremote" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://github.com/TangoMan75/freeremote/releases" target="_blank" rel="noopener">Releases</a>
+          <a href="https://github.com/TangoMan75/freeremote/issues" target="_blank" rel="noopener">Issues</a>
+        </div>
+        <div class="footer-col">
+          <h3>Docs</h3>
+          <a href="https://github.com/TangoMan75/freeremote#readme" target="_blank" rel="noopener">README</a>
+          <a href="https://github.com/TangoMan75/freeremote/blob/main/LICENSE" target="_blank" rel="noopener">MIT license</a>
+          <a href="https://github.com/TangoMan75/freeremote/blob/main/THIRD_PARTY_NOTICES.md" target="_blank" rel="noopener">Third-party notices</a>
+        </div>
+        <div class="footer-col">
+          <h3>Connect</h3>
+          <a href="https://tangoman.io" target="_blank" rel="noopener">tangoman.io</a>
+          <a href="mailto:mat@tangoman.io">mat@tangoman.io</a>
+          <a href="https://github.com/TangoMan75" target="_blank" rel="noopener">@TangoMan75</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Matthias Morin. Released under the MIT license.</p>
+        <p>Android is a trademark of Google LLC. Freebox is a trademark of Free.</p>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-title">
+    <div class="lightbox-head">
+      <p id="lightbox-title">Screenshot</p>
+      <button class="lightbox-close" type="button" aria-label="Close image">
+        <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-close"/></svg>
+      </button>
+    </div>
+    <img id="lightbox-image" src="" alt="">
+  </dialog>
+
+  <p class="sr-only" id="copy-status" role="status" aria-live="polite"></p>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" role="img" aria-label="FreeRemote">
+  <rect width="108" height="108" rx="24" fill="#0B0E13"/>
+  <path fill="#FFFFFF" d="M22,28h64c4.4,0 8,3.6 8,8v40c0,4.4 -3.6,8 -8,8h-64c-4.4,0 -8,-3.6 -8,-8v-40c0,-4.4 3.6,-8 8,-8zM22,36v40h64v-40z"/>
+  <path fill="#1565C0" d="M54,44a10,10 0,1 0,0 20a10,10 0,1 0,0 -20zM44,64h20v6h-20z"/>
+</svg>

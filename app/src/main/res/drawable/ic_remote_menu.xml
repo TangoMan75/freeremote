@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Derived from remotefreebox-gui/images/menu.svg
+     https://github.com/MaximeCheramy/remotefreebox-gui
+     BSD-2-Clause, Copyright (c) 2016 Maxime Cheramy.
+     Recoloured white for the FreeRemote dark theme. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="16.82dp"
+    android:viewportWidth="108.0356"
+    android:viewportHeight="75.7107">
+    <group
+        android:translateX="-27.2995"
+        android:translateY="-144.7655">
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="5"
+            android:strokeLineJoin="round"
+            android:pathData="M34.8503,147.2655 H127.7843 A5.0508,5.0508 0 0 1 132.8351,152.3163 V212.9254 A5.0508,5.0508 0 0 1 127.7843,217.9762 H34.8503 A5.0508,5.0508 0 0 1 29.7995,212.9254 V152.3163 A5.0508,5.0508 0 0 1 34.8503,147.2655 Z" />
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="6.5"
+            android:strokeLineJoin="miter"
+            android:strokeLineCap="butt"
+            android:pathData="M81,205.3 V166.5 L99.2,195.5 L117.4,166.5 V205.3" />
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="2.4325"
+            android:pathData="M41.885,163.7668 H65.1911 V170.4053 H41.885 Z" />
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="2.4325"
+            android:pathData="M41.885,170.5703 H65.1911 V177.2089 H41.885 Z" />
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="2.4325"
+            android:pathData="M41.885,177.3739 H65.1911 V184.0125 H41.885 Z" />
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="2.4325"
+            android:pathData="M41.885,184.2132 H65.1911 V190.8518 H41.885 Z" />
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="2.4325"
+            android:pathData="M41.885,190.8739 H65.1911 V197.5125 H41.885 Z" />
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="2.4325"
+            android:pathData="M41.885,197.6239 H65.1911 V204.2625 H41.885 Z" />
+    </group>
+</vector>

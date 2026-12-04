@@ -1,0 +1,28 @@
+# Gradle
+.gradle/
+/build/
+app/build/
+
+# Local Android SDK configuration
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Other editors
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and reports
+*.log
+*.hprof
+
+# Secrets
+keystore.properties
+freeremote-release.jks

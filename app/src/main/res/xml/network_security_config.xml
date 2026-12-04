@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Cleartext stays disabled everywhere except the Freebox API hosts.
+         Discovery and Freebox OS only ever use hd1/hd2/mafreebox.freebox.fr;
+         a box addressed by bare IP would be rejected here. -->
+    <base-config cleartextTrafficPermitted="false" />
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">freebox.fr</domain>
+    </domain-config>
+</network-security-config>
